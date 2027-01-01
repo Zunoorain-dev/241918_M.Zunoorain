@@ -1,0 +1,18 @@
+Docker setup
+
+Build the image:
+  docker build -t postmark:local .
+
+Create local credentials:
+  node scripts/setup.cjs
+
+Start the full stack:
+  docker compose up --build --wait
+
+Open:
+  Application: http://127.0.0.1:8080
+  Prometheus: http://127.0.0.1:9090
+  Grafana: http://127.0.0.1:3100
+
+Stop:
+  docker compose down
